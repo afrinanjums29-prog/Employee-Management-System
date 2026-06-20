@@ -1,8 +1,6 @@
 # Employee Management System
-
 ## 📌 Overview
 A console-based Employee Management System developed using Java, JDBC, and MySQL. The project allows users to manage employee records efficiently through CRUD operations and provides additional salary analytics features.
-
 ## 🚀 Features
 
 - ➕ Add Employee
@@ -22,7 +20,6 @@ A console-based Employee Management System developed using Java, JDBC, and MySQL
 - Object-Oriented Programming (OOP)
 
 ## 📂 Project Structure
-```
 EmployeeManagementSystem
 │
 ├── DBConnection.java
@@ -30,17 +27,14 @@ EmployeeManagementSystem
 ├── EmployeeDAO.java
 ├── Main.java
 └── README.md
-```
 
 ## 🗄️ Database
 ### Database Name
-```
 employee_db
-```
+
 ### Table Name
-```
 employees
-```
+
 
 ### Table Structure
 | Column Name | Data Type |
@@ -68,8 +62,8 @@ Remove employee records from the database.
 - Sort employees based on salary.
 
 ## 📷 Sample Menu
-```
-===== Employee Management System =====
+
+         Employee Management System 
 1. Add Employee
 2. View Employees
 3. Search Employee
@@ -79,7 +73,7 @@ Remove employee records from the database.
 7. Total Employees
 8. Highest Salary Employee
 9. Sort Employees By Salary
-```
+
 
 ## 🎯 Learning Outcomes
 
